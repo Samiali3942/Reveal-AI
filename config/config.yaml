@@ -1,0 +1,81 @@
+# Configuration file for Image Forgery Detection System
+
+# Data Preprocessing
+preprocessing:
+  target_size: [128, 128]
+  normalize: true
+  augmentation:
+    enabled: true
+    horizontal_flip: true
+    rotation_range: 5
+    contrast_adjustment: true
+    gaussian_noise: true
+    noise_std: 0.01
+
+# Model Configuration
+model:
+  cnn_backbone: "densenet121"
+  pretrained: true
+  num_classes: 2  # genuine vs manipulated
+  dropout: 0.5
+
+# Feature Extraction
+features:
+  frequency_analysis:
+    enabled: true
+    dct_block_size: 8
+  texture_noise:
+    enabled: true
+    high_pass_filter_size: 3
+  spatial_consistency:
+    enabled: true
+  metadata:
+    enabled: true
+
+# JPEG Ghost Detection
+jpeg_ghost:
+  enabled: true
+  quality_range: [40, 100]
+  quality_step: 5
+  color_space: "YCbCr"
+  gaussian_filter_size: 5
+  gaussian_sigma: 1.0
+
+# Multi-Cue Fusion
+fusion:
+  method: "attention_weighted"
+  attention_dim: 256
+
+# Classification
+classification:
+  threshold: 0.5
+  optimization_metric: "roc_auc"
+
+# Explainable Output
+explainable:
+  heatmap_method: "gradient_weighted"
+  textual_explanation: true
+  highlight_threshold: 0.7
+
+# Continual Learning
+continual_learning:
+  enabled: true
+  feedback_buffer_size: 100
+  retrain_interval: 50  # number of feedback samples
+  learning_rate: 0.0001
+  batch_size: 32
+
+# Paths
+paths:
+  pretrained_models: "models/pretrained"
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  feedback_storage: "data/feedback"
+
+# Evaluation
+evaluation:
+  metrics: ["accuracy", "precision", "recall", "f1_score", "auc"]
+  datasets:
+    - "CASIA2.0"
+    - "FaceForensics++"
+    - "Real_vs_Fake"

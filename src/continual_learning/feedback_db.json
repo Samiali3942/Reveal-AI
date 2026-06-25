@@ -1,0 +1,30 @@
+[
+    {
+        "image": "data\\raw\\pandu.jpg",
+        "original_prediction": 1,
+        "final_prediction": "genuine",
+        "confidence": 0.7149444341659545,
+        "feedback": "wrong"
+    },
+    {
+        "image": "data\\raw\\pandu.jpg",
+        "original_prediction": 1,
+        "final_prediction": "genuine",
+        "confidence": 1.0,
+        "feedback": "looks real"
+    },
+    {
+        "image": "data\\raw\\pandu.jpg",
+        "original_prediction": 0,
+        "final_prediction": "genuine",
+        "confidence": 0.5052520036697388,
+        "feedback": "correct"
+    },
+    {
+        "image": "data\\raw\\fake_1011.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 0.515501081943512,
+        "feedback": "correct"
+    }
+]

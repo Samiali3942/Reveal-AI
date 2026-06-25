@@ -1,0 +1,661 @@
+[
+    {
+        "image": "data/raw/test_image.jpg",
+        "original_prediction": "genuine",
+        "final_prediction": "manipulated",
+        "confidence": 0.8500000000000001,
+        "feedback": "this is wrong"
+    },
+    {
+        "image": "data/raw/test_image.jpg",
+        "original_prediction": "manipulated",
+        "final_prediction": "genuine",
+        "confidence": 1.0,
+        "feedback": "looks real"
+    },
+    {
+        "image": "data/raw/test_image1.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 0.5350664854049683,
+        "feedback": "correct"
+    },
+    {
+        "image": "data/raw/test_image1.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 1.0,
+        "feedback": "looks fake"
+    },
+    {
+        "image": "data/raw/test_image1.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 1.0,
+        "feedback": "looks fake"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 0,
+        "final_prediction": "manipulated",
+        "confidence": 0.7073983669281005,
+        "feedback": "wrong"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 1.0,
+        "feedback": "looks fake"
+    },
+    {
+        "image": "data/raw/test_image2.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 0.5306065082550049,
+        "feedback": "correct"
+    },
+    {
+        "image": "data/raw/test_image2.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "confidence": 0.5161017775535583,
+        "feedback": "correct"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 0,
+        "final_prediction": "manipulated",
+        "confidence": 1.0,
+        "feedback": "looks fake"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 0,
+        "final_prediction": "manipulated",
+        "confidence": 1.0,
+        "feedback": "looks fake"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 0,
+        "final_prediction": "manipulated",
+        "target_label": 1,
+        "feedback_label": "manipulated",
+        "confidence": 1.0,
+        "feedback": "looks fake"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "target_label": 1,
+        "feedback_label": "correct",
+        "confidence": 0.5721818208694458,
+        "feedback": "correct"
+    },
+    {
+        "image": "data/raw/fake_1011.jpg",
+        "original_prediction": 1,
+        "final_prediction": "manipulated",
+        "target_label": 1,
+        "feedback_label": "correct",
+        "confidence": 0.6686123609542847,
+        "feedback": "correct"
+    },
+    {
+        "image": "data/raw/fakerl.jpg",
+        "original_prediction": 1,
+        "final_prediction": "genuine",
+        "target_label": 0,
+        "feedback_label": "genuine",
+        "confidence": 1.0,
+        "feedback": "looks real"
+    },
+    {
+        "image": "data/raw/fakerl.jpg",
+        "original_prediction": 1,
+        "final_prediction": "genuine",
+        "target_label": 0,
+        "feedback_label": "incorrect",
+        "confidence": 0.7890042781829834,
+        "feedback": "wrong"
+    },
+    {
+        "image": "data/raw/01558.jpg",
+        "original_prediction": 1,
+        "final_prediction": "genuine",
+        "target_label": 0,
+        "feedback_label": "genuine",
+        "confidence": 1.0,
+        "feedback": "looks real"
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmp0g5h4mdf.jpg",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.8071046471595764
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmptka5gxca.jpg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.772826075553894
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmpaprgs0g6.jpg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.6063393354415894
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmpx49prorp.jpg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5109958648681641
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmp_ybsuscs.jpg",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.5904784202575684
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmpznralcxc.jpeg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Model prediction was wrong",
+        "confidence": 0.6721751689910889
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmpf_v8he_j.jpg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Model prediction was wrong",
+        "confidence": 0.6388898491859436
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmp7labgj4n.jpg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5386847257614136
+    },
+    {
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmp7labgj4n.jpg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5386847257614136
+    },
+    {
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpg70akk4u.jpg",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.5016076564788818
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "58ebe98e765d5abc572b4014cd7335f1fd77ed842b93a455829b12399b7d8d92",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpywgujjld.jpg",
+        "uploaded_name": "00G7CTY1FF.jpg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.5747812986373901
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "58ebe98e765d5abc572b4014cd7335f1fd77ed842b93a455829b12399b7d8d92",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpywgujjld.jpg",
+        "uploaded_name": "00G7CTY1FF.jpg",
+        "original_prediction": 1,
+        "target_label": null,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.16666666666666666,
+        "genuine_votes": 0,
+        "manipulated_votes": 1,
+        "votes_received": 1,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": false
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "c4ad0614b8952d4434871ca4eb01f7b7dbbc8eced09dad3e3c861536ccd955fd",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpcrsq_vx8.jpg",
+        "uploaded_name": "00010.jpg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.634322464466095
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "c4ad0614b8952d4434871ca4eb01f7b7dbbc8eced09dad3e3c861536ccd955fd",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpcrsq_vx8.jpg",
+        "uploaded_name": "00010.jpg",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.6666666666666666,
+        "genuine_votes": 4,
+        "manipulated_votes": 1,
+        "votes_received": 5,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": true
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "c4ad0614b8952d4434871ca4eb01f7b7dbbc8eced09dad3e3c861536ccd955fd",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpgjhmp2g3.jpg",
+        "uploaded_name": "00010.jpg",
+        "voter_email": "reviewer02.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.634322464466095
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "c4ad0614b8952d4434871ca4eb01f7b7dbbc8eced09dad3e3c861536ccd955fd",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpmfh_e9ue.jpg",
+        "uploaded_name": "00010.jpg",
+        "voter_email": "reviewer03.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.634322464466095
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "c4ad0614b8952d4434871ca4eb01f7b7dbbc8eced09dad3e3c861536ccd955fd",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmprwzg55i8.jpg",
+        "uploaded_name": "00010.jpg",
+        "voter_email": "reviewer04.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.634322464466095
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "c4ad0614b8952d4434871ca4eb01f7b7dbbc8eced09dad3e3c861536ccd955fd",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp_8d1m1de.jpg",
+        "uploaded_name": "00010.jpg",
+        "voter_email": "reviewer06.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5127290487289429
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp5eery30f.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.9046158790588379
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp5eery30f.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.8333333333333334,
+        "genuine_votes": 5,
+        "manipulated_votes": 1,
+        "votes_received": 6,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": true
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp8lg__npr.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "voter_email": "reviewer02.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.8035683035850525
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpeaa5uqmt.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "voter_email": "reviewer03.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.8035683035850525
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpld5t8q6v.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "voter_email": "reviewer04.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.8035683035850525
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpld5t8q6v.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "voter_email": "reviewer05.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.8035683035850525
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "2c67ed7e2464e242a963952b43ccc54953c0636ef853639a28fa73def52c2e62",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpld5t8q6v.JPG",
+        "uploaded_name": "Copy of DSC00010.JPG",
+        "voter_email": "reviewer06.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.8035683035850525
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "edd20b2ada96f397e5ad6717b5705703c956f1ae3ae6e4814b208ea6c45bf06d",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpn60yk450.jpg",
+        "uploaded_name": "00018.jpg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.6809750199317932
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "edd20b2ada96f397e5ad6717b5705703c956f1ae3ae6e4814b208ea6c45bf06d",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpn60yk450.jpg",
+        "uploaded_name": "00018.jpg",
+        "original_prediction": 0,
+        "target_label": null,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.16666666666666666,
+        "genuine_votes": 1,
+        "manipulated_votes": 0,
+        "votes_received": 1,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": false
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp229k2gww.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.9075674414634705
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp229k2gww.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "original_prediction": 0,
+        "target_label": null,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.5,
+        "genuine_votes": 3,
+        "manipulated_votes": 3,
+        "votes_received": 6,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": false
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpx8h49unf.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "voter_email": "reviewer02.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.9075674414634705
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp64mu6oez.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "voter_email": "reviewer03.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.7665314078330994
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp91rrxqab.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "voter_email": "reviewer04.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.9075674414634705
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp5gzs5h5b.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "voter_email": "reviewer05.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.8547244071960449
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "3dcf2f58fddda9b17ba159fa9c131ded462944d938d3963e833b40ba83b34d6f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmp64mu6oez.jpeg",
+        "uploaded_name": "boy.jpeg",
+        "voter_email": "reviewer06.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.7665314078330994
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "d7ee23e6179ed623298e3368a07d310df1d17746a4943148e476498fbb14f14b",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpwl5r0s0y.jpeg",
+        "uploaded_name": "fman.jpeg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5112385749816895
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "d7ee23e6179ed623298e3368a07d310df1d17746a4943148e476498fbb14f14b",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpwl5r0s0y.jpeg",
+        "uploaded_name": "fman.jpeg",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.6666666666666666,
+        "genuine_votes": 0,
+        "manipulated_votes": 4,
+        "votes_received": 4,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": true
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "d7ee23e6179ed623298e3368a07d310df1d17746a4943148e476498fbb14f14b",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpwl5r0s0y.jpeg",
+        "uploaded_name": "fman.jpeg",
+        "voter_email": "reviewer02.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5112385749816895
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "d7ee23e6179ed623298e3368a07d310df1d17746a4943148e476498fbb14f14b",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpwl5r0s0y.jpeg",
+        "uploaded_name": "fman.jpeg",
+        "voter_email": "reviewer03.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5112385749816895
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "d7ee23e6179ed623298e3368a07d310df1d17746a4943148e476498fbb14f14b",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpwl5r0s0y.jpeg",
+        "uploaded_name": "fman.jpeg",
+        "voter_email": "reviewer04.demo@gmail.com",
+        "original_prediction": 0,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.5112385749816895
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpgtw3h_q2.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Looks fake / manipulated",
+        "confidence": 0.9415208697319031
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpgtw3h_q2.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "consensus_majority",
+        "confidence": 1.0,
+        "genuine_votes": 0,
+        "manipulated_votes": 6,
+        "votes_received": 6,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": true
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpp0t8a93w.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "voter_email": "reviewer02.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.7450766563415527
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpp0t8a93w.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "voter_email": "reviewer03.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.7450766563415527
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpp0t8a93w.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "voter_email": "reviewer04.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.7450766563415527
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpp0t8a93w.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "voter_email": "reviewer05.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.7450766563415527
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "ffe228cfbeac70a0e4f065de6170408eda56d88fbf93d0bac249fdc7b15ebf3f",
+        "image": "C:\\Users\\aneri\\AppData\\Local\\Temp\\tmpp0t8a93w.jpeg",
+        "uploaded_name": "3_faces.jpeg",
+        "voter_email": "reviewer06.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.7450766563415527
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "974c23379ad8928b0ec9890e6c00b4b9f8429dd1d7b53c1fe44949c33a08bc76",
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmppv5f1bjm.jpg",
+        "uploaded_name": "fake_1011.jpg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 1,
+        "feedback_label": "Model prediction was correct",
+        "confidence": 0.7821506261825562
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "974c23379ad8928b0ec9890e6c00b4b9f8429dd1d7b53c1fe44949c33a08bc76",
+        "image": "C:\\Users\\Samiali\\AppData\\Local\\Temp\\tmppv5f1bjm.jpg",
+        "uploaded_name": "fake_1011.jpg",
+        "original_prediction": 1,
+        "target_label": null,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.16666666666666666,
+        "genuine_votes": 0,
+        "manipulated_votes": 1,
+        "votes_received": 1,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": false
+    }
+]

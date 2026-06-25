@@ -1,0 +1,62 @@
+[
+    {
+        "record_type": "user_vote",
+        "image_id": "img-1",
+        "image": "sample.jpg",
+        "uploaded_name": "sample.jpg",
+        "voter_email": "reviewer01.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.61
+    },
+    {
+        "record_type": "consensus_feedback",
+        "image_id": "img-1",
+        "image": "sample.jpg",
+        "uploaded_name": "sample.jpg",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "consensus_majority",
+        "confidence": 0.6666666666666666,
+        "genuine_votes": 4,
+        "manipulated_votes": 0,
+        "votes_received": 4,
+        "total_reviewers": 6,
+        "majority_threshold": 4,
+        "consensus_reached": true
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "img-1",
+        "image": "sample.jpg",
+        "uploaded_name": "sample.jpg",
+        "voter_email": "reviewer02.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.61
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "img-1",
+        "image": "sample.jpg",
+        "uploaded_name": "sample.jpg",
+        "voter_email": "reviewer03.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.61
+    },
+    {
+        "record_type": "user_vote",
+        "image_id": "img-1",
+        "image": "sample.jpg",
+        "uploaded_name": "sample.jpg",
+        "voter_email": "reviewer04.demo@gmail.com",
+        "original_prediction": 1,
+        "target_label": 0,
+        "feedback_label": "Looks real / genuine",
+        "confidence": 0.61
+    }
+]
